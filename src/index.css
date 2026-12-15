@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --obsidian: #0b0c10;
+    --charcoal: #12141b;
+    --paper: #f6f3ed;
+    --vermilion: #e63946;
+    --indigo-jp: #3d5a80;
+    --gold-jp: #d4a373;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b0c10;
+    color: #f6f3ed;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Syne', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-kanji {
+    font-family: 'Noto Serif JP', serif;
+  }
+}
+
+/* Custom sleek scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle editorial film grain overlay */
+.editorial-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Glassmorphism helper */
+.glass-nav {
+  background: rgba(11, 12, 16, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(246, 243, 237, 0.08);
+}
+
+.glass-card {
+  background: rgba(18, 20, 27, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(246, 243, 237, 0.1);
+}
